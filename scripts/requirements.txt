@@ -29,7 +29,7 @@ funcy==1.14
 future==0.18.2
 gensim==3.8.1
 helpdev==0.6.10
-idna==2.8
+idna==3.15
 imagesize==1.1.0
 importlib-metadata==1.2.0
 intervaltree==3.0.2
@@ -183,7 +183,7 @@ future==0.18.2
 gensim==3.8.1
 helpdev==0.6.10
 htmlmin==0.1.12
-idna==2.8
+idna==3.15
 imagesize==1.1.0
 importlib-metadata==1.2.0
 intervaltree==3.0.2
@@ -361,7 +361,7 @@ future==0.18.2
 gensim==3.8.1
 helpdev==0.6.10
 htmlmin==0.1.12
-idna==2.8
+idna==3.15
 imagesize==1.1.0
 importlib-metadata==1.2.0
 intervaltree==3.0.2

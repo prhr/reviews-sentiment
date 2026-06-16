@@ -126,7 +126,7 @@ spyder-kernels==1.8.1
 srsly==0.2.0
 testpath==0.4.4
 thinc==7.3.1
-tornado==6.0.3
+tornado==6.5.7
 tqdm==4.40.1
 traitlets==4.3.3
 typed-ast==1.4.0
@@ -301,7 +301,7 @@ srsly==0.2.0
 terminado==0.8.3
 testpath==0.4.4
 thinc==7.3.1
-tornado==6.0.3
+tornado==6.5.7
 tqdm==4.40.1
 traitlets==4.3.3
 typed-ast==1.4.0
@@ -479,7 +479,7 @@ srsly==0.2.0
 terminado==0.8.3
 testpath==0.4.4
 thinc==7.3.1
-tornado==6.0.3
+tornado==6.5.7
 tqdm==4.40.1
 traitlets==4.3.3
 typed-ast==1.4.0
